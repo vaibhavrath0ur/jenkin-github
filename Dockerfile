@@ -2,6 +2,6 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-COPY app.py .
+COPY demo1.py .
 
-CMD ["python", "app.py"]
+CMD ["python", "demo1.py"]
